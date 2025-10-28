@@ -1,0 +1,11 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/favicon.ico/route": "/favicon.ico",
+  "/page": "/",
+  "/(main)/c/[[...id]]/page": "/c/[[...id]]",
+  "/(main)/d/page": "/d",
+  "/(main)/d/archive/page": "/d/archive",
+  "/(main)/d/update/[id]/page": "/d/update/[id]",
+  "/(auth)/login/page": "/login",
+  "/(main)/d/upload/page": "/d/upload"
+}

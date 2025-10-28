@@ -1,0 +1,9 @@
+{
+  "/(auth)/login/page": "app/(auth)/login/page.js",
+  "/(main)/c/[[...id]]/page": "app/(main)/c/[[...id]]/page.js",
+  "/(main)/d/page": "app/(main)/d/page.js",
+  "/(main)/d/update/[id]/page": "app/(main)/d/update/[id]/page.js",
+  "/(main)/d/upload/page": "app/(main)/d/upload/page.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/page": "app/page.js"
+}

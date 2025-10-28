@@ -1,0 +1,31 @@
+{
+  "pages": {
+    "/(main)/d/page": [
+      "static/chunks/node_modules_next_dist_8db7fb1f._.js",
+      "static/chunks/src_app_favicon_ico_mjs_243aa161._.js",
+      "static/chunks/[root-of-the-server]__29e53b92._.js",
+      "static/chunks/[root-of-the-server]__98603c90._.css",
+      "static/chunks/src_app_layout_tsx_0a548d63._.js",
+      "static/chunks/node_modules_next_dist_client_components_builtin_global-error_a10ffed5.js",
+      "static/chunks/src_4ad0dea0._.js",
+      "static/chunks/node_modules_3d4cce62._.js",
+      "static/chunks/src_app_(main)_layout_tsx_a10ffed5._.js",
+      "static/chunks/src_6e457178._.js",
+      "static/chunks/node_modules_tailwind-merge_dist_bundle-mjs_mjs_56b6fd65._.js",
+      "static/chunks/node_modules_pdfjs-dist_build_pdf_mjs_3d65fee8._.js",
+      "static/chunks/node_modules_pdfjs-dist_build_f0201e3c._.js",
+      "static/chunks/node_modules_react-pdf_dist_7658e80e._.js",
+      "static/chunks/node_modules_09bb99e2._.js",
+      "static/chunks/src_app_(main)_d_page_tsx_ac68f15e._.js",
+      "static/chunks/[turbopack]_browser_dev_hmr-client_hmr-client_ts_57d40746._.js",
+      "static/chunks/node_modules_next_dist_compiled_react-dom_1e674e59._.js",
+      "static/chunks/node_modules_next_dist_compiled_next-devtools_index_a9cb0712.js",
+      "static/chunks/node_modules_next_dist_compiled_5150ccfd._.js",
+      "static/chunks/node_modules_next_dist_client_cf1d9188._.js",
+      "static/chunks/node_modules_next_dist_b0daae9a._.js",
+      "static/chunks/node_modules_@swc_helpers_cjs_b3dc30d6._.js",
+      "static/chunks/_a0ff3932._.js",
+      "static/chunks/turbopack-_cdba956c._.js"
+    ]
+  }
+}

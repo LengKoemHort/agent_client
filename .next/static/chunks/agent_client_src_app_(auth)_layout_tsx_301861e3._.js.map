@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/lengk/AMK_RAG/agent_client/src/app/%28auth%29/layout.tsx"],"sourcesContent":["\"use client\";\r\nimport React from \"react\";\r\nimport \"@/app/globals.css\";\r\n\r\nexport default function AuthLayout({\r\n  children,\r\n}: {\r\n  children: React.ReactNode;\r\n}) {\r\n  return (\r\n    <div className=\"bg-base-200 min-h-screen flex items-center justify-center\">\r\n      {children}\r\n    </div>\r\n  );\r\n}\r\n"],"names":[],"mappings":";;;;;AAAA;;;AAIe,SAAS,WAAW,KAIlC;QAJkC,EACjC,QAAQ,EAGT,GAJkC;IAKjC,qBACE,6MAAC;QAAI,WAAU;kBACZ;;;;;;AAGP;KAVwB","debugId":null}}]
+}

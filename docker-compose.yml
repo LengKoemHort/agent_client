@@ -1,0 +1,22 @@
+services:
+  caddy:
+    image: caddy:latest
+    container_name: caddy
+    env_file:
+      - ./.env
+    ports:
+      - "443:443"
+      - "3443:3443"
+    volumes:
+      - caddy_data:/data
+      - caddy_config:/config
+      - ./Caddyfile:/etc/caddy/Caddyfile
+      - ./certs:/etc/caddy/certs
+    restart: unless-stopped
+    command: ["caddy", "run", "--watch", "--config", "/etc/caddy/Caddyfile"]
+    extra_hosts:
+      - "host.docker.internal:192.168.102.213"
+
+volumes:
+  caddy_data:
+  caddy_config:
